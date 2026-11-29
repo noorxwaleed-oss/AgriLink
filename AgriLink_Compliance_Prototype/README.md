@@ -40,33 +40,6 @@ The app reads these values from `.env`:
 - `OPENAI_API_BASE` (optional; defaults to `https://api.openai.com/v1`)
 - `AGRI_LINK_MODEL` (optional; defaults to `gpt-6-luna`)
 
-Do not commit `.env` or any API key. The included `.gitignore` protects it.
-
-## Suggested live demo
-
-### Case 1: valid but incomplete documents
-
-- Product: Fresh tomatoes
-- Origin: Morocco
-- Destination: France
-- Organic: No
-- Documents: Commercial invoice, Packing list
-
-Expected: the app marks the invoice and packing list as provided, the phytosanitary certificate as missing, and gives a draft recommendation.
-
-### Case 2: incomplete input
-
-Leave Product form empty.
-
-Expected: the app explains that it needs Fresh, Frozen, Dried, or Processed before it can check requirements.
-
-### Case 3: human-review case
-
-- Organic: Yes
-- Documents: Organic certificate (expired)
-
-Expected: the app flags the expired certificate and routes the case to human review.
-
 ## Architecture
 
 ```text
