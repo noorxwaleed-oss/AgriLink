@@ -1,0 +1,51 @@
+{
+  "ruleset_version": "demo-2026.11",
+  "last_reviewed": "2026-11-28",
+  "rules": [
+    {
+      "id": "EU-FRESH-001",
+      "product_forms": ["Fresh"],
+      "destinations": ["France", "Germany", "Netherlands"],
+      "requirements": [
+        {"name": "Commercial invoice", "reason": "Identifies the commercial transaction.", "source": "Synthetic demo rule based on common trade documentation", "risk": "medium"},
+        {"name": "Packing list", "reason": "Describes packages, quantities, and weights.", "source": "Synthetic demo rule based on common trade documentation", "risk": "medium"},
+        {"name": "Phytosanitary certificate", "reason": "Fresh plant products may require plant-health documentation.", "source": "Synthetic demo rule based on plant-health controls", "risk": "high"}
+      ]
+    },
+    {
+      "id": "EU-FROZEN-001",
+      "product_forms": ["Frozen"],
+      "destinations": ["France", "Germany", "Netherlands"],
+      "requirements": [
+        {"name": "Commercial invoice", "reason": "Identifies the commercial transaction.", "source": "Synthetic demo rule based on common trade documentation", "risk": "medium"},
+        {"name": "Packing list", "reason": "Describes packages, quantities, and weights.", "source": "Synthetic demo rule based on common trade documentation", "risk": "medium"},
+        {"name": "Cold-chain record", "reason": "Supports review of temperature-controlled transport.", "source": "Synthetic demo rule based on cold-chain controls", "risk": "high"}
+      ]
+    },
+    {
+      "id": "US-FRESH-001",
+      "product_forms": ["Fresh"],
+      "destinations": ["United States"],
+      "requirements": [
+        {"name": "Commercial invoice", "reason": "Identifies the commercial transaction.", "source": "Synthetic demo rule based on common trade documentation", "risk": "medium"},
+        {"name": "Packing list", "reason": "Describes packages, quantities, and weights.", "source": "Synthetic demo rule based on common trade documentation", "risk": "medium"},
+        {"name": "Phytosanitary certificate", "reason": "Fresh plant products may require plant-health documentation.", "source": "Synthetic demo rule based on plant-health controls", "risk": "high"},
+        {"name": "Importer entry information", "reason": "Supports destination-side import processing.", "source": "Synthetic demo rule based on import-entry controls", "risk": "high"}
+      ]
+    },
+    {
+      "id": "GEN-PROCESSED-001",
+      "product_forms": ["Processed", "Dried"],
+      "destinations": ["France", "Germany", "Netherlands", "United States"],
+      "requirements": [
+        {"name": "Commercial invoice", "reason": "Identifies the commercial transaction.", "source": "Synthetic demo rule based on common trade documentation", "risk": "medium"},
+        {"name": "Packing list", "reason": "Describes packages, quantities, and weights.", "source": "Synthetic demo rule based on common trade documentation", "risk": "medium"},
+        {"name": "Ingredient and allergen statement", "reason": "Processed foods may require composition information.", "source": "Synthetic demo rule based on food-labelling controls", "risk": "high"}
+      ]
+    }
+  ],
+  "conditional_requirements": [
+    {"condition": "organic", "requirement": {"name": "Organic certificate", "reason": "The product is declared organic.", "source": "Synthetic demo rule based on organic-claim controls", "risk": "high"}},
+    {"condition": "destination_unknown", "requirement": {"name": "Destination-specific review", "reason": "No destination-specific rule can be selected.", "source": "Prototype validation policy", "risk": "high"}}
+  ]
+}
