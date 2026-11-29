@@ -52,24 +52,30 @@ This repository contains two things:
 ## ✅ Project Status
 
 **Complete**
-- *AgriLink platform vision covering the eight-agent workflow from onboarding to delivery. *
-- *Working Streamlit interface for the Market-Entry Requirements Checker. *
-Structured input collection for product, product form, origin, destination, quantity, organic status, and available documents.
-Validation of missing and incorrect input without crashing.
-Versioned synthetic rules base for selected product forms and destinations.
-Document comparison with Provided, Missing, and human-review results.
-Risk-level assignment: Low, Medium, High, or Blocked.
-Human-review flags for missing high-risk documents and expired certificates.
-AI explanation layer for structured compliance results.
-Rule-grounded design: the AI explains the result but does not create the requirements.
+- AgriLink platform vision covering the eight-agent workflow from onboarding to delivery. 
+- Working Streamlit interface for the Market-Entry Requirements Checker. 
+- Validation of missing and incorrect input without crashing.
+- Versioned synthetic rules base for selected product forms and destinations.
+- Risk-level assignment: Low, Medium, High, or Blocked.
+- Human-review flags for missing high-risk documents and expired certificates.
+  
 **Not complete**
-- *(list honestly what is missing or simplified)*
+- The rules are synthetic demonstration data, not verified official customs rules.
+- The prototype currently uses structured form fields rather than a full natural-language Intake Agent.
+- The AI explanation is currently demonstrated mainly in English, not fully implemented in Arabic, English, and French.
+- Uploaded PDF or image document analysis is not implemented.
+- The system does not verify whether certificates are authentic with official authorities.
+- The full Supervisor Agent is represented by validation and risk checks, but not yet as a separate agent module.
+- There is no real human-review dashboard or admin queue.
 
 **With more time**
-- Cover more products and destinations, with every rule verified against its official source.
-- Add the other agents (Matching, Pricing & Logistics) as working models.
-- Add a Human-review screen for the admin.
-- Add automatic checks that rules are still up to date.
+-Replace synthetic rules with verified official rules for selected products and destinations.
+- Add source URLs, effective dates, review dates, rule owners, and approval status to every rule.
+- Build a natural-language Intake Agent that extracts structured trade data from user requests.
+- Add PDF and image document upload with OCR and document-field extraction.
+- Add document cross-checking for names, products, quantities, dates, and certificate status.
+- Create an admin human-review dashboard with approve, reject, request-more-information, and pause actions.
+- Add automated tests and task-specific benchmark results for different models.
 
 ---
 
