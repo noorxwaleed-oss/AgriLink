@@ -31,7 +31,7 @@ This repository contains two things:
 
 ## 🏗️ System Architecture
 
-### Platform vision: the six agents
+### Platform vision: the seven agents
 
 | # | Agent | Task |
 |---|---|---|
@@ -39,8 +39,9 @@ This repository contains two things:
 | 2 | **Compliance** | Finds required and missing documents for a destination |
 | 3 | **Deal & Payment** | Follows the deal from offer to delivery |
 | 4 | **Quality Check** | examines product information and photos to identify possible quality concerns |
-| 5 | **Regulatory Watch** | Monitors official sources and proposes rule updates |
-| 6 | **Supervisor / Auditor** | Reviews every agent's output and stops doubtful results |
+| 5 | **Dispute Assistant** | If the buyer reports damage, shortage, delay, or another delivery problem, the Dispute Assistant collects and organizes the relevant evidence. |
+| 6 | **Regulatory Watch** | Monitors official sources and proposes rule updates |
+| 7 | **Supervisor / Auditor** | Reviews every agent's output and stops doubtful results |
 
 **Deal flow:** Sign-up → Onboarding → Listing → Matching → Compliance → Pricing → Deal & Payment → Delivery, with the Supervisor checking each handoff.
 
