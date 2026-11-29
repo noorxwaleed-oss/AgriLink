@@ -10,7 +10,7 @@ AgriLink connects **producers and exporters** with **buyers and importers**. Ins
 
 This repository contains two things:
 
-1. **The vision** for running the whole platform with AI (see `docs/`).
+1. **The vision** for running the whole platform with AI (see `docs/AgriLink_Platform.pdf`).
 2. **A working model** of one function: the **Market-Entry Requirements Checker**. You enter a product and a destination (EU or US), and it lists the documents and registrations typically required, flags anything missing, explains each result, and marks what needs human review.
 
 > ⚠️ Every output about customs, labelling, or pricing is a **draft for review**, not a final or approved result.
