@@ -30,8 +30,6 @@ streamlit run app.py
 
 Then open the local URL printed by Streamlit.
 
-The app also works without an API key. In that case it uses a transparent fallback explanation, so the rule engine and validation can still be demonstrated.
-
 ## AI configuration
 
 The app reads these values from `.env`:
