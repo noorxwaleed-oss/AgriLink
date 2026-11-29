@@ -47,7 +47,7 @@ This repository contains two things:
 
 **Human approval is always required for:** signing contracts, releasing payments, rejecting shipments, and any result the Supervisor flags.
 
-📄 The full vision and diagram are in `docs/AgriLink_Vision.pdf`.
+📄 The full vision and diagram are in `docs/AgriLink_Platform.pdf`.
 
 
 ## ✅ Project Status
